@@ -1,0 +1,55 @@
+{
+  "schema_version": "1",
+  "created_at": "2026-12-01T12:00:00+00:00",
+  "description": "RECOVERX deterministic synthetic demo reference manifest",
+  "entries": [
+    {
+      "relative_path": "EXPECTED_RESULTS.md",
+      "size_bytes": 1737,
+      "modified_at": "2026-12-01T12:00:00+00:00",
+      "sha256": "04225673584d47c499086830affb14be2fe8ee556857c0e01f9f923e5715f863"
+    },
+    {
+      "relative_path": "My Documents/annual report 2024.txt",
+      "size_bytes": 121,
+      "modified_at": "2026-12-01T12:00:00+00:00",
+      "sha256": "0da485c6546588e5bace6f88d490beb707b9f657aecab9cc8e001cee02ee48f5"
+    },
+    {
+      "relative_path": "archives/2026/q4/ledger_snapshot.csv",
+      "size_bytes": 3974,
+      "modified_at": "2026-12-01T12:00:00+00:00",
+      "sha256": "800e3f17cf21064a3b9ba48c6fc3db96915da3095a7baeb45fe24dacd2a666b2"
+    },
+    {
+      "relative_path": "config/app_settings.json",
+      "size_bytes": 77,
+      "modified_at": "2026-12-01T12:00:00+00:00",
+      "sha256": "7c14b4d24b440f6323ec869a183146275b4cc530af62d70bd9bca4763e0058d7"
+    },
+    {
+      "relative_path": "critical/deleted_recovery_key.txt",
+      "size_bytes": 40,
+      "modified_at": "2026-12-01T12:00:00+00:00",
+      "sha256": "a057a2d0de3c396905874df6d8393c614586ec8c77946778e79fcd739bf2f33c"
+    },
+    {
+      "relative_path": "logs/system_events.log",
+      "size_bytes": 2511,
+      "modified_at": "2026-12-01T12:00:00+00:00",
+      "sha256": "4f4ef45cc57ebb9805018f66fd9a75db04c61088e569a74d3e92311a481e76f6"
+    },
+    {
+      "relative_path": "notes/untracked_notes.txt",
+      "size_bytes": 58,
+      "modified_at": "2026-12-01T12:00:00+00:00",
+      "sha256": null
+    },
+    {
+      "relative_path": "records/customer_export.csv",
+      "size_bytes": 62,
+      "modified_at": "2026-12-01T12:00:00+00:00",
+      "sha256": "574c855aa937d1b5be9aa6a828f156a08842b0b2e4c1577c94a95021f78ec03e"
+    }
+  ]
+}

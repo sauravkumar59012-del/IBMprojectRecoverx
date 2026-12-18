@@ -1,0 +1,19 @@
+# Environment & secrets — NEVER commit credentials or encrypted token blobs
+.env
+.env.*
+!.env.example
+*.dpapi
+*.enc
+*.key
+recoverx_data/
+backend/recoverx_data/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/

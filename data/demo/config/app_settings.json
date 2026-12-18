@@ -1,0 +1,5 @@
+{
+  "environment": "demo",
+  "retention_days": 30,
+  "compression": "none"
+}

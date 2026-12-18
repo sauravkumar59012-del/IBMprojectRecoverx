@@ -1,0 +1,91 @@
+{
+  "report_id": "20723d56-bdd8-4784-bf9d-ee078d507c47",
+  "generated_at": "2026-12-18T05:43:17.475335+00:00",
+  "drill": {
+    "id": "21568ee9-d360-476b-9a20-0b3b12d39365",
+    "source_id": "329a2817-2c22-4623-81a9-ff500bfffa04",
+    "scan_id": "ceb42690-fb86-4719-b4c9-733da1ea6b55",
+    "manifest_id": "8c3570b7-0225-493f-87aa-a8aaa1b8f161",
+    "status": "COMPLETE",
+    "started_at": "2026-12-18T05:43:17.150301+00:00",
+    "finished_at": "2026-12-18T05:43:17.293161+00:00",
+    "total_files": 8,
+    "pass_count": 5,
+    "fail_count": 1,
+    "unknown_count": 2,
+    "error_count": 0,
+    "not_tested_count": 0,
+    "bytes_restored": 8641
+  },
+  "limitations": [
+    "SHA-256 comparison proves byte-for-byte equality to the trusted reference only. It does not prove the reference was correct, the file is malware-free, or the backup provider is trustworthy.",
+    "UNKNOWN status means no trusted reference hash was available for comparison.",
+    "Timestamps alone do not prove a successful backup."
+  ],
+  "items": [
+    {
+      "relative_path": "EXPECTED_RESULTS.md",
+      "status": "PASS",
+      "source_hash": "04225673584d47c499086830affb14be2fe8ee556857c0e01f9f923e5715f863",
+      "restored_hash": "04225673584d47c499086830affb14be2fe8ee556857c0e01f9f923e5715f863",
+      "size_bytes": 1737,
+      "error_detail": null
+    },
+    {
+      "relative_path": "My Documents/annual report 2024.txt",
+      "status": "PASS",
+      "source_hash": "0da485c6546588e5bace6f88d490beb707b9f657aecab9cc8e001cee02ee48f5",
+      "restored_hash": "0da485c6546588e5bace6f88d490beb707b9f657aecab9cc8e001cee02ee48f5",
+      "size_bytes": 121,
+      "error_detail": null
+    },
+    {
+      "relative_path": "archives/2026/q4/ledger_snapshot.csv",
+      "status": "PASS",
+      "source_hash": "800e3f17cf21064a3b9ba48c6fc3db96915da3095a7baeb45fe24dacd2a666b2",
+      "restored_hash": "800e3f17cf21064a3b9ba48c6fc3db96915da3095a7baeb45fe24dacd2a666b2",
+      "size_bytes": 3974,
+      "error_detail": null
+    },
+    {
+      "relative_path": "config/app_settings.json",
+      "status": "PASS",
+      "source_hash": "7c14b4d24b440f6323ec869a183146275b4cc530af62d70bd9bca4763e0058d7",
+      "restored_hash": "7c14b4d24b440f6323ec869a183146275b4cc530af62d70bd9bca4763e0058d7",
+      "size_bytes": 77,
+      "error_detail": null
+    },
+    {
+      "relative_path": "logs/system_events.log",
+      "status": "PASS",
+      "source_hash": "4f4ef45cc57ebb9805018f66fd9a75db04c61088e569a74d3e92311a481e76f6",
+      "restored_hash": "4f4ef45cc57ebb9805018f66fd9a75db04c61088e569a74d3e92311a481e76f6",
+      "size_bytes": 2511,
+      "error_detail": null
+    },
+    {
+      "relative_path": "notes/untracked_notes.txt",
+      "status": "UNKNOWN",
+      "source_hash": null,
+      "restored_hash": "963aa0bb96c3f3456bdd19a097107eeccf906265c01a82db5621e19aca5bb314",
+      "size_bytes": 58,
+      "error_detail": null
+    },
+    {
+      "relative_path": "records/customer_export.csv",
+      "status": "FAIL",
+      "source_hash": "574c855aa937d1b5be9aa6a828f156a08842b0b2e4c1577c94a95021f78ec03e",
+      "restored_hash": "7d306e1b74d17de08434b0f5bb20a2e18b96019b04140a6e42b8db58f0c9e0f0",
+      "size_bytes": 96,
+      "error_detail": null
+    },
+    {
+      "relative_path": "temp/extra_unlisted_artifact.txt",
+      "status": "UNKNOWN",
+      "source_hash": null,
+      "restored_hash": "9a4675e1b9289af22d0d635e6cfb25ec11a581f5276313cd959c500fb387fdd2",
+      "size_bytes": 67,
+      "error_detail": null
+    }
+  ]
+}
